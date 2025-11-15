@@ -1,18 +1,20 @@
-import { useState } from "react";
+import React, { useState } from "react";
 
 function useForm(initialValues, validate, onSubmit) {
   // 1. Create state for form values and errors
   const [values, setValues] = useState(initialValues)
 
   // 2. Create handleChange - updates the right field as the user types
-  function handleChange(e) {}
+  function handleChange(e) {
     e.prevent.default();
-
+  }
     
+
+
 
   // 3. Create handleSubmit - prevents default, runs validation, and calls onSubmit if valid
   function handleSubmit(e) {
-
+      e.prevent.default();
     // Run validation (if validate function is provided)
 
     // Set errors if there are any
